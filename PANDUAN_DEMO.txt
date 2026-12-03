@@ -1,0 +1,10 @@
+Pertemuan 5 — List dan Tabel
+======================================
+Tujuan: mendemonstrasikan SATU contoh penyelesaian tugas individu yang sesuai tahapan mata kuliah.
+Cara menjalankan: buka berkas index.html melalui browser (jika ada), dan buka kode menggunakan VS Code.
+Langkah kelas: (1) tampilkan hasil (2) jelaskan struktur file (3) demonstrasikan kode inti (4) ubah satu elemen (5) refresh browser (6) minta mahasiswa membuat versi berbeda.
+Catatan: Semua konten tentang Komunitas Baca Kampus adalah data FIKTIF. Form HTML tidak mengirim data ke server dan tidak menyimpan input.
+Integritas akademik: contoh ini bahan demonstrasi, bukan untuk dikumpulkan apa adanya. Mahasiswa wajib mengganti konteks, konten, serta menuliskan kode sendiri.
+
+DEMONSTRASI SPESIFIK:
+Bedakan daftar urutan dan non-urutan; tunjukkan thead, tbody, tfoot, th, td, colspan.
